@@ -16,10 +16,10 @@ pip install -r requirements.txt
 ### Run API Server
 ```bash
 # Development
-uvicorn src.api.kayoscrypto_api:app --reload --host 0.0.0.0 --port 8000
+uvicorn api.kayoscrypto_api:app --reload --host 0.0.0.0 --port 8000
 
 # Production  
-uvicorn src.api.kayoscrypto_api:app --host 0.0.0.0 --port 8000 --workers 4
+uvicorn api.kayoscrypto_api:app --host 0.0.0.0 --port 8000 --workers 4
 ```
 
 ### Test API
